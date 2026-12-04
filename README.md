@@ -41,5 +41,5 @@ Program flowchart: [design/flowchart.md](design/flowchart.md)
 See [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
 
 ## Author
-[YOUR FULL NAME] | CMS ID: 133-26-0011 | BS Computer Systems Engineering, Semester 1
+Name Abdul Bari | CMS ID: 133-26-0011 | BS Computer Systems Engineering, Semester 1
 Sukkur IBA University
